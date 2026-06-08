@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Audiowide&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Press+Start+2P&display=swap"
+        rel="stylesheet">
+    <link rel="shortcut icon" href="./src/img.icons8.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <img src="./src/icons8-math-ios-17-filled-96.png" alt="logo" style="background-color: aliceblue; max-height: 7%;" >
+        <h1 class="audiowide-italic name" style="margin-top:10%;">Calculator</h1>
+    </header>
+    <section>
+        <div class="calculator">
+            <!-- Display -->
+            <input type="text" id="display" disabled />
+
+            <!-- Buttons -->
+            <div>
+                <div class="button-row">
+                    <button id="7" onclick="appendInput(7)">7</button>
+                    <button id="8" onclick="appendInput(8)">8</button>
+                    <button id="9" onclick="appendInput(9)">9</button>
+                    <button id="/" onclick="appendOperation('/')">/</button>
+                </div>
+                <div class="button-row">
+                    <button id="4" onclick="appendInput(4)">4</button>
+                    <button id="5" onclick="appendInput(5)">5</button>
+                    <button id="6" onclick="appendInput(6)">6</button>
+                    <button id="*" onclick="appendOperation('*')">*</button>
+                </div>
+                <div class="button-row">
+                    <button id="1" onclick="appendInput(1)">1</button>
+                    <button id="2" onclick="appendInput(2)">2</button>
+                    <button id="3" onclick="appendInput(3)">3</button>
+                    <button id="-" onclick="appendOperation('-')">-</button>
+                </div>
+                <div class="button-row">
+                    <button id="0" onclick="appendInput(0)">0</button>
+                    <button id="." onclick="appendDecimalPoint()">.</button>
+                    <button id="=" onclick="calculate()">=</button>
+                    <button id="+" onclick="appendOperation('+')">+</button>
+                </div>
+
+                <button id="clear" type="reset" onclick="resetInput()">AC</button>
+                <button id="del" onclick="del()">DEL</button>
+            </div>
+        </div>
+    </section>
+    <!-- Linking external JavaScript file -->
+    <script src="calculator.js"></script>
+</body>
+
+</html>

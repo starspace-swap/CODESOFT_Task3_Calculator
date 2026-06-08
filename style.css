@@ -1,0 +1,142 @@
+body {
+    padding: 0;
+    margin: 0;
+    height: 100vh;
+    /* vh - viewport height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle,
+            rgba(29, 38, 113, 0.3) 0%,
+            #62136d22 140%);
+    background-color: #050505;
+}
+
+hr {
+    margin-left: 5%;
+    margin-right: 6%;
+    height: 0.5%;
+    border: none;
+    background: radial-gradient(circle, red 0%, blue 100%);
+    opacity: 0.23;
+}
+
+.michroma-regular {
+    font-family: "Michroma", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.montserrat {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.audiowide-italic {
+    font-family: "Audiowide", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+
+}
+
+.press-start-2p-regular {
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.mozilla-headline {
+    font-family: "Mozilla Headline", sans-serif;
+    font-weight: 500;
+
+}
+
+.links {
+    text-decoration: none;
+    text-underline-offset: 2px;
+    color: rgb(171, 169, 185);
+}
+
+
+.para {
+    color: aliceblue;
+    /* font-family: monospace; */
+    font-weight: 300;
+    font-size: medium;
+    margin-left: 5%;
+    text-align: justify;
+}
+
+.name {
+    text-shadow: 2x 1px 2px #050505;
+    border: #050505;
+    -webkit-text-stroke: 2px rgba(0, 0, 0, 0.148);
+    color: rgba(255, 255, 255, 0.867);
+    /* margin-bottom: none;
+        padding-bottom: none; */
+    margin-top: 4%;
+    color: aliceblue;
+    font-size: clamp(1rem, 4vw, 4rem);
+}
+
+button {
+    color: rgb(20, 0, 14);
+    font-size: clamp(1rem, 1.5vw, 2.5rem);
+    background-color: rgb(246, 248, 249);
+    border-color: #05050518;
+    border-radius: 8px;
+    padding: 10px 10px;
+    min-width: 40px;
+    max-height: 40px;
+    margin: 0.1em;
+    font-family: "Audiowide", sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    flex-direction:row;
+    padding: 0.2%;
+    padding-left: 2%;
+    position:fixed;
+    left:0;
+    top:0;
+    margin-left: 7%;
+}
+
+
+section {
+    position: relative;
+    /* FIX 1: Anchor the absolute image to this card */
+    overflow: hidden;
+    /* FIX 2: Prevent image edges from spilling past border-radius */
+    color: rgba(0, 0, 0, 0.69);
+    background-color: rgba(2, 2, 88, 0.453);
+    text-align: center;
+    padding: 10% 50px 10%;
+    max-height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    max-width: 200px;
+}
+
+input {
+    border-radius: 5px;
+    padding: 1%;
+    border: 2px solid rgb(216, 155, 42);
+    height: 100%;
+    font-size: medium;
+    color: #ffffff;
+    background-color: rgba(32, 83, 90, 0.584);
+    height: 30px;
+    font-size: clamp(1rem, 1.5vw, 2.5rem);
+    font-family: "Audiowide", sans-serif;
+    margin-bottom: 10px;
+    max-width: 200px;
+    text-align: right;
+}
